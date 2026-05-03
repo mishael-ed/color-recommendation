@@ -1,0 +1,501 @@
+R,G,B,colour_name,label
+10,10,10,Black,1
+0,0,128,Navy,1
+20,20,80,Midnight Blue,1
+80,0,0,Maroon,1
+50,0,80,Midnight Blue,1
+30,30,30,Dark Charcoal,1
+139,0,0,Dark Red,1
+0,100,100,Dark Teal,1
+64,0,64,Dark Charcoal,1
+25,25,112,Midnight Blue,1
+85,107,47,Dark Olive Green,1
+128,0,128,Purple,1
+70,70,70,Charcoal,1
+0,50,0,Dark Charcoal,1
+34,34,34,Dark Charcoal,1
+128,128,128,Gray,0
+150,100,50,Sienna,1
+100,149,237,Cornflower Blue,0
+60,179,113,Medium Sea Green,0
+205,133,63,Peru,0
+176,196,222,Light Steel Blue,0
+144,238,144,Pale Green,0
+210,180,140,Tan,0
+152,251,152,Pale Green,0
+160,82,45,Sienna,1
+255,255,255,White,0
+255,255,0,Yellow,0
+0,255,0,Lime,0
+255,200,200,Peach Puff,0
+200,230,255,Lavender,0
+255,240,200,Blanched Almond,0
+220,220,220,Gainsboro,0
+255,165,0,Orange,0
+240,128,128,Light Coral,0
+255,218,185,Peach Puff,0
+173,216,230,Light Blue,0
+255,105,180,Hot Pink,0
+50,205,50,Lime Green,0
+255,215,0,Gold,0
+245,245,220,Beige,0
+102,179,92,Medium Sea Green,0
+14,106,71,Dark Teal,1
+188,20,102,Crimson,1
+121,210,214,Sky Blue,0
+74,202,87,Medium Sea Green,0
+116,99,103,Dim Gray,1
+151,130,149,Gray,0
+52,1,87,Midnight Blue,1
+235,157,37,Goldenrod,0
+129,191,187,Medium Aquamarine,0
+20,160,203,Light Sea Green,0
+57,21,252,Blue,1
+235,88,48,Tomato,0
+218,58,254,Medium Orchid,0
+169,255,219,Pale Turquoise,0
+187,207,14,Yellow Green,0
+189,189,174,Silver,0
+189,50,107,Indian Red,1
+54,243,63,Lime Green,0
+248,130,228,Violet,0
+50,134,20,Forest Green,1
+72,166,17,Olive Drab,0
+131,88,59,Sienna,1
+13,241,249,Cyan,0
+8,89,52,Dark Slate Gray,1
+129,83,91,Dim Gray,1
+110,187,198,Medium Aquamarine,0
+171,252,7,Chartreuse,0
+174,34,205,Blue Violet,1
+80,163,49,Olive Drab,0
+103,131,1,Olive,0
+253,133,53,Coral,0
+105,3,53,Maroon,1
+220,190,145,Burlywood,0
+217,43,161,Deep Pink,0
+201,189,227,Thistle,0
+13,94,47,Dark Slate Gray,1
+14,199,205,Dark Turquoise,0
+214,251,248,Light Cyan,0
+189,39,212,Medium Orchid,1
+207,236,81,Yellow Green,0
+110,52,23,Saddle Brown,1
+153,216,251,Light Sky Blue,0
+187,123,236,Orchid,0
+40,156,14,Forest Green,0
+44,64,88,Charcoal,1
+70,8,87,Indigo,1
+128,235,135,Pale Green,0
+215,62,138,Indian Red,0
+242,80,135,Light Coral,0
+162,162,32,Dark Goldenrod,0
+122,4,233,Dark Violet,1
+230,249,40,Yellow,0
+27,134,200,Steel Blue,0
+71,11,161,Indigo,1
+32,47,246,Blue,1
+150,61,215,Blue Violet,1
+36,98,171,Steel Blue,1
+103,213,218,Medium Turquoise,0
+34,192,226,Dark Turquoise,0
+100,174,205,Cornflower Blue,0
+130,0,4,Maroon,1
+217,246,254,Light Cyan,0
+141,102,26,Sienna,1
+136,206,14,Yellow Green,0
+89,41,123,Dark Slate Blue,1
+204,178,62,Goldenrod,0
+95,230,240,Turquoise,0
+51,252,95,Spring Green,0
+131,221,228,Sky Blue,0
+150,230,236,Pale Turquoise,0
+142,170,28,Yellow Green,0
+35,12,159,Dark Blue,1
+70,186,242,Medium Turquoise,0
+85,27,65,Charcoal,1
+169,44,61,Brown,1
+184,244,133,Pale Green,0
+27,27,107,Midnight Blue,1
+43,83,29,Dark Slate Gray,1
+189,74,127,Indian Red,1
+249,246,91,Burlywood,0
+216,230,189,Light Gray,0
+224,128,120,Light Coral,0
+26,189,120,Medium Sea Green,0
+115,204,232,Sky Blue,0
+2,102,197,Dark Cyan,1
+199,154,136,Rosy Brown,0
+61,164,224,Cornflower Blue,0
+50,233,171,Turquoise,0
+151,206,58,Yellow Green,0
+117,159,95,Gray,0
+215,232,179,Wheat,0
+112,61,240,Blue Violet,1
+185,51,11,Firebrick,1
+253,38,129,Deep Pink,0
+130,112,100,Dim Gray,1
+112,183,80,Yellow Green,0
+186,112,1,Dark Goldenrod,0
+129,219,53,Yellow Green,0
+86,228,223,Turquoise,0
+224,128,146,Light Coral,0
+125,129,52,Olive Drab,0
+171,217,159,Pale Green,0
+197,159,246,Plum,0
+67,182,202,Medium Turquoise,0
+183,122,144,Rosy Brown,0
+254,37,23,Orange Red,0
+68,115,97,Sea Green,1
+197,213,138,Tan,0
+254,239,143,Navajo White,0
+96,200,123,Medium Sea Green,0
+186,69,207,Medium Orchid,0
+92,2,147,Indigo,1
+251,186,163,Navajo White,0
+146,89,194,Slate Blue,1
+254,146,147,Light Salmon,0
+95,198,51,Lime Green,0
+232,160,167,Tan,0
+127,38,81,Brown,1
+103,128,10,Olive,0
+219,184,216,Thistle,0
+177,150,158,Rosy Brown,0
+221,41,98,Crimson,1
+6,251,143,Medium Spring Green,0
+89,111,248,Royal Blue,0
+243,59,112,Deep Pink,0
+1,128,47,Forest Green,1
+253,139,196,Hot Pink,0
+36,159,250,Dodger Blue,0
+246,8,232,Magenta,0
+98,146,47,Olive Drab,0
+207,130,147,Rosy Brown,0
+151,53,119,Purple,1
+160,151,115,Rosy Brown,0
+74,112,199,Steel Blue,1
+163,165,103,Dark Sea Green,0
+83,253,226,Turquoise,0
+111,253,216,Aquamarine,0
+98,152,92,Dim Gray,0
+145,127,109,Gray,0
+81,193,53,Lime Green,0
+162,207,188,Silver,0
+168,227,160,Pale Green,0
+67,32,141,Dark Slate Blue,1
+20,47,147,Midnight Blue,1
+247,127,135,Light Coral,0
+134,194,144,Dark Sea Green,0
+127,32,175,Dark Violet,1
+203,186,114,Tan,0
+213,118,21,Chocolate,0
+237,157,37,Goldenrod,0
+229,108,50,Chocolate,0
+181,7,26,Firebrick,1
+26,225,20,Lime Green,0
+29,96,27,Dark Green,1
+110,191,224,Sky Blue,0
+196,251,60,Yellow Green,0
+47,146,3,Forest Green,0
+34,191,48,Lime Green,0
+255,16,171,Deep Pink,0
+219,157,220,Plum,0
+45,116,5,Forest Green,1
+98,123,232,Cornflower Blue,0
+36,23,92,Midnight Blue,1
+240,45,180,Deep Pink,0
+94,98,187,Slate Blue,1
+224,115,190,Orchid,0
+252,212,159,Navajo White,0
+214,160,255,Plum,0
+66,127,17,Forest Green,1
+24,233,222,Dark Turquoise,0
+53,57,66,Charcoal,1
+103,173,23,Olive Drab,0
+113,31,174,Purple,1
+85,150,193,Steel Blue,0
+126,154,233,Cornflower Blue,0
+129,217,16,Lawn Green,0
+103,160,136,Cadet Blue,0
+42,245,175,Turquoise,0
+38,220,169,Light Sea Green,0
+246,25,98,Crimson,0
+49,152,151,Light Sea Green,0
+12,59,249,Blue,1
+134,56,35,Saddle Brown,1
+172,19,64,Brown,1
+7,255,237,Cyan,0
+143,141,203,Dark Gray,0
+114,214,142,Medium Aquamarine,0
+91,97,65,Dark Olive Green,1
+31,214,190,Dark Turquoise,0
+85,50,152,Dark Slate Blue,1
+185,62,189,Medium Orchid,1
+124,149,57,Olive Drab,0
+57,85,48,Dark Slate Gray,1
+179,169,69,Peru,0
+14,53,234,Blue,1
+187,100,224,Medium Orchid,0
+7,52,59,Dark Charcoal,1
+235,107,4,Chocolate,0
+102,195,5,Olive Drab,0
+108,223,115,Dark Sea Green,0
+93,46,98,Dark Slate Blue,1
+54,167,51,Lime Green,0
+143,12,113,Purple,1
+123,105,157,Slate Gray,1
+146,144,119,Gray,0
+62,18,91,Midnight Blue,1
+57,182,89,Medium Sea Green,0
+228,217,116,Burlywood,0
+61,22,126,Indigo,1
+136,139,244,Medium Slate Blue,0
+128,57,121,Dim Gray,1
+0,238,33,Lime,0
+95,125,117,Dim Gray,0
+47,88,231,Royal Blue,1
+236,116,128,Light Coral,0
+15,188,230,Deep Sky Blue,0
+191,190,68,Yellow Green,0
+21,92,246,Royal Blue,1
+194,75,153,Medium Orchid,0
+143,178,228,Sky Blue,0
+85,184,28,Lime Green,0
+205,219,68,Yellow Green,0
+46,240,93,Lime Green,0
+237,189,243,Thistle,0
+196,203,143,Tan,0
+217,217,175,Wheat,0
+84,38,99,Charcoal,1
+32,253,221,Turquoise,0
+100,22,249,Blue Violet,1
+9,245,68,Lime Green,0
+99,33,179,Dark Slate Blue,1
+222,137,249,Violet,0
+146,185,95,Dark Sea Green,0
+0,247,68,Spring Green,0
+236,3,15,Red,0
+23,79,246,Royal Blue,1
+1,240,219,Dark Turquoise,0
+127,159,218,Cornflower Blue,0
+83,151,139,Cadet Blue,0
+177,162,123,Rosy Brown,0
+32,160,188,Light Sea Green,0
+178,170,100,Rosy Brown,0
+11,66,64,Dark Slate Gray,1
+160,167,73,Yellow Green,0
+42,43,28,Dark Charcoal,1
+140,11,94,Purple,1
+45,129,252,Dodger Blue,0
+242,241,34,Yellow,0
+214,80,89,Indian Red,0
+7,92,153,Teal,1
+201,89,253,Medium Orchid,0
+161,114,104,Gray,0
+134,195,57,Yellow Green,0
+244,113,236,Violet,0
+74,156,119,Medium Sea Green,0
+163,216,20,Yellow Green,0
+252,248,163,Moccasin,0
+137,100,200,Slate Blue,0
+151,191,226,Sky Blue,0
+176,98,239,Medium Orchid,0
+35,209,240,Deep Sky Blue,0
+230,95,151,Hot Pink,0
+150,189,223,Sky Blue,0
+36,11,112,Midnight Blue,1
+182,12,22,Firebrick,1
+216,98,104,Indian Red,0
+29,16,112,Midnight Blue,1
+61,83,111,Dark Slate Gray,1
+216,85,140,Indian Red,0
+186,18,176,Dark Violet,1
+99,139,188,Steel Blue,0
+232,146,75,Sandy Brown,0
+8,198,27,Lime Green,0
+205,222,127,Burlywood,0
+51,82,249,Royal Blue,1
+110,143,116,Gray,0
+68,98,139,Dark Slate Blue,1
+24,179,122,Medium Sea Green,0
+212,227,52,Yellow Green,0
+150,143,56,Olive Drab,0
+38,108,180,Steel Blue,1
+41,185,166,Light Sea Green,0
+141,222,121,Dark Sea Green,0
+132,162,214,Cornflower Blue,0
+220,234,74,Yellow Green,0
+145,238,75,Yellow Green,0
+8,73,185,Medium Blue,1
+235,144,252,Violet,0
+229,6,173,Deep Pink,0
+140,167,169,Dark Gray,0
+136,177,26,Yellow Green,0
+121,193,4,Yellow Green,0
+28,164,165,Light Sea Green,0
+82,135,239,Cornflower Blue,0
+108,64,85,Dim Gray,1
+243,144,254,Violet,0
+70,216,44,Lime Green,0
+131,35,69,Brown,1
+251,158,18,Orange,0
+188,107,181,Medium Orchid,0
+166,90,201,Medium Orchid,0
+89,18,38,Maroon,1
+125,194,172,Medium Aquamarine,0
+140,241,219,Aquamarine,0
+125,57,147,Dark Slate Blue,1
+219,199,60,Goldenrod,0
+126,104,166,Light Slate Gray,1
+0,130,204,Dodger Blue,0
+91,189,248,Cornflower Blue,0
+190,251,112,Pale Green,0
+152,55,160,Purple,1
+165,116,133,Rosy Brown,0
+57,43,172,Dark Slate Blue,1
+159,172,60,Yellow Green,0
+46,148,79,Sea Green,0
+117,212,202,Medium Aquamarine,0
+251,228,163,Navajo White,0
+226,146,19,Goldenrod,0
+184,145,46,Peru,0
+232,48,13,Orange Red,0
+142,158,0,Olive,0
+116,53,117,Dark Slate Blue,1
+2,143,214,Dodger Blue,0
+184,202,11,Yellow Green,0
+73,223,15,Lime Green,0
+199,101,203,Medium Orchid,0
+151,155,116,Gray,0
+7,121,91,Dark Teal,1
+163,89,135,Gray,1
+185,59,177,Medium Orchid,1
+27,219,100,Spring Green,0
+40,227,191,Turquoise,0
+154,245,190,Aquamarine,0
+144,200,160,Dark Sea Green,0
+244,211,204,Bisque,0
+219,239,156,Wheat,0
+140,45,34,Brown,1
+252,133,81,Coral,0
+114,255,196,Aquamarine,0
+46,152,193,Steel Blue,0
+9,55,29,Dark Charcoal,1
+241,250,108,Navajo White,0
+4,118,247,Dodger Blue,0
+32,117,64,Sea Green,1
+145,223,238,Sky Blue,0
+176,10,84,Crimson,1
+25,62,216,Royal Blue,1
+85,58,26,Dark Olive Green,1
+176,204,160,Dark Gray,0
+97,104,98,Dim Gray,1
+254,128,148,Light Coral,0
+239,54,5,Orange Red,0
+219,208,196,Light Gray,0
+94,132,101,Dim Gray,0
+2,180,22,Forest Green,0
+228,52,164,Deep Pink,0
+201,201,82,Yellow Green,0
+144,84,77,Sienna,1
+200,109,0,Dark Goldenrod,0
+50,172,204,Light Sea Green,0
+3,189,192,Dark Turquoise,0
+112,231,31,Lawn Green,0
+33,91,94,Dark Slate Gray,1
+71,38,153,Dark Slate Blue,1
+249,161,181,Plum,0
+117,2,122,Purple,1
+49,11,192,Medium Blue,1
+53,235,132,Spring Green,0
+221,221,250,Lavender,0
+56,144,111,Sea Green,0
+254,46,150,Deep Pink,0
+206,228,84,Yellow Green,0
+141,65,74,Sienna,1
+178,102,165,Rosy Brown,0
+191,251,225,Pale Turquoise,0
+37,49,97,Midnight Blue,1
+81,29,78,Charcoal,1
+90,178,190,Medium Aquamarine,0
+225,51,248,Magenta,0
+165,224,215,Powder Blue,0
+78,251,29,Lawn Green,0
+246,105,50,Tomato,0
+80,132,28,Olive Drab,0
+131,137,183,Light Slate Gray,0
+144,73,16,Saddle Brown,1
+251,83,215,Hot Pink,0
+68,33,5,Dark Charcoal,1
+52,193,204,Medium Turquoise,0
+125,234,42,Yellow Green,0
+239,202,114,Burlywood,0
+110,248,150,Pale Green,0
+182,79,94,Indian Red,1
+202,117,143,Rosy Brown,0
+7,131,103,Teal,1
+131,183,24,Yellow Green,0
+194,95,194,Medium Orchid,0
+154,92,159,Gray,1
+177,60,121,Indian Red,1
+50,146,20,Forest Green,0
+4,209,91,Spring Green,0
+169,60,21,Brown,1
+148,69,0,Saddle Brown,1
+132,232,11,Lawn Green,0
+89,45,33,Saddle Brown,1
+176,77,217,Medium Orchid,0
+44,154,72,Sea Green,0
+25,248,46,Lime Green,0
+120,213,238,Sky Blue,0
+55,93,106,Dark Slate Gray,1
+62,47,60,Charcoal,1
+80,25,35,Dark Charcoal,1
+0,7,112,Navy,1
+98,252,179,Aquamarine,0
+206,46,126,Indian Red,1
+55,213,13,Lime Green,0
+217,27,214,Magenta,0
+77,215,129,Medium Sea Green,0
+108,153,13,Olive Drab,0
+186,55,114,Indian Red,1
+6,2,110,Navy,1
+150,237,106,Pale Green,0
+238,251,236,Honeydew,0
+17,249,37,Lime,0
+226,114,14,Chocolate,0
+191,216,118,Tan,0
+228,27,201,Deep Pink,0
+38,184,16,Lime Green,0
+230,85,217,Orchid,0
+125,43,24,Saddle Brown,1
+144,12,211,Dark Violet,1
+24,67,137,Dark Slate Blue,1
+66,232,108,Medium Sea Green,0
+145,110,227,Medium Slate Blue,0
+110,213,33,Yellow Green,0
+110,7,167,Purple,1
+112,235,82,Yellow Green,0
+41,168,100,Medium Sea Green,0
+5,179,25,Forest Green,0
+63,225,186,Turquoise,0
+183,58,108,Indian Red,1
+197,228,120,Burlywood,0
+32,180,149,Light Sea Green,0
+20,197,69,Lime Green,0
+246,111,3,Dark Orange,0
+93,74,189,Slate Blue,1
+61,93,94,Dark Slate Gray,1
+151,54,136,Purple,1
+246,130,242,Violet,0
+30,39,228,Medium Blue,1
+35,151,222,Dodger Blue,0
+5,65,211,Medium Blue,1
+219,74,3,Orange Red,0
+78,133,117,Dim Gray,0
+112,93,247,Medium Slate Blue,0
+229,178,61,Goldenrod,0
+184,193,78,Yellow Green,0
+202,135,25,Dark Goldenrod,0
+178,172,43,Yellow Green,0
+132,69,153,Slate Blue,1
